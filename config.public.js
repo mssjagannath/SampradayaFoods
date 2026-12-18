@@ -6,7 +6,7 @@ window.SAMPRADAYA_PUBLIC = {
   /* WhatsApp number used by every "Order on WhatsApp" button.
      Write it with the country code and digits only: no +, spaces or dashes.
      Example for the Indian number 98765 43210:  "919876543210" */
-  whatsappNumber: "",
+  whatsappNumber: "917032713678",
 
   /* Optional. Shown on the Contact page only when filled in. */
   supportPhone: "",
