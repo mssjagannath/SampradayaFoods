@@ -1,1 +1,16 @@
-(function(){const id=document.body.dataset.product;const p=window.SAMPRADAYA_PRODUCTS?.[id];if(!p)return;const q=s=>document.querySelector(s);q('[data-product-image]').src=p.image;q('[data-product-image]').alt=p.name;q('[data-product-name]').textContent=p.name;q('[data-product-te]').textContent=p.te;q('[data-product-description]').textContent=p.description;q('[data-product-price]').textContent='₹'+p.price.toLocaleString('en-IN');q('[data-product-pack]').textContent=p.pack;q('[data-add-product]').addEventListener('click',()=>{const cart=JSON.parse(localStorage.getItem('sampradaya-cart')||'[]');const item=cart.find(x=>x.id===p.id);if(item)item.qty++;else cart.push({...p,qty:1});localStorage.setItem('sampradaya-cart',JSON.stringify(cart));q('[data-product-status]').textContent=p.name+' added to your bag.'});})();
+(function(){
+  const cfg=window.SAMPRADAYA_PUBLIC||{};
+  const id=document.body.dataset.product;
+  const p=window.SAMPRADAYA_PRODUCTS?.[id];
+  if(!p)return;
+  const q=s=>document.querySelector(s);
+  q('[data-product-image]').src=p.image;
+  q('[data-product-image]').alt=p.name+', '+p.te;
+  q('[data-product-name]').textContent=p.name;
+  q('[data-product-te]').textContent=p.te;
+  q('[data-product-description]').textContent=p.description;
+  q('[data-product-price]').textContent=cfg.showPrices?'\u20b9'+p.price.toLocaleString('en-IN')+' / '+p.pack:'Message us for prices and pack sizes';
+  q('[data-product-pack]').textContent=cfg.showPrices?p.pack:'Ask us';
+  q('[data-wa-product]').dataset.wa="Hello Sampradaya Foods! I'd like to order "+p.name+" ("+p.te+").\nQuantity: \nNeeded by: ";
+  if(window.SampradayaWA)window.SampradayaWA.bind();
+})();
