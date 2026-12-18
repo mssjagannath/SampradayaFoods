@@ -7,14 +7,10 @@ A simple showcase website for Sampradaya Foods, a home kitchen making Andhra swe
 | What | Where |
 |---|---|
 | WhatsApp number, phone, email, Instagram, show/hide prices | `config.public.js` |
-| Menu items (name, Telugu name, description, price, pack size, photo) | `catalogue.js` |
-| Photos | `assets/` (keep the same file names, or update `catalogue.js`) |
+| Menu items, Telugu names and prices (all per kg) | `catalogue.js` |
+| Photos | `assets/` (add `image:'assets/name.webp'` to an item in `catalogue.js` to show it) |
 | Homepage wording | `index.html` |
 | FAQ wording | the FAQ list in `index.html` and `faq.html` |
-
-## WhatsApp number
-
-Open `config.public.js` and set `whatsappNumber` using the country code and digits only, for example `"919876543210"`.
 
 ## Local preview
 

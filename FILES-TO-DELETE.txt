@@ -1,0 +1,11 @@
+Delete these files from your GitHub repository (they are no longer used):
+
+chegodilu.html
+our-story.html
+blog.html
+andhra-festival-snacks.html
+gifting-andhra-snacks.html
+terms.html
+category.js
+assets/chegodilu.webp
+assets/hero-story.webp

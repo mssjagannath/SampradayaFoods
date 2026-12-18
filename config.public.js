@@ -13,7 +13,7 @@ window.SAMPRADAYA_PUBLIC = {
   supportEmail: "",
   instagramUrl: "",
 
-  /* Set to true to show prices and pack sizes on the menu and product pages.
-     Keep false until the prices in catalogue.js are your real prices. */
-  showPrices: false
+  /* true = show the prices from catalogue.js on the menu and product pages.
+     Set to false to hide all prices. */
+  showPrices: true
 };

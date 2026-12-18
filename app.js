@@ -3,16 +3,12 @@
   const products=Object.values(window.SAMPRADAYA_PRODUCTS||{});
   const $=s=>document.querySelector(s);
   const state={telugu:false};
-  function renderProducts(){
-    $('#product-grid').innerHTML=products.map(window.sampradayaCard).join('');
-    if(window.SampradayaWA)window.SampradayaWA.bind($('#product-grid'));
-  }
   function toast(message){const t=$('#toast');t.textContent=message;t.classList.add('show');setTimeout(()=>t.classList.remove('show'),1800)}
   $('#menu-button').addEventListener('click',()=>{const n=$('#main-nav');const open=n.classList.toggle('is-open');$('#menu-button').setAttribute('aria-expanded',open)});
   document.querySelectorAll('#main-nav a').forEach(a=>a.addEventListener('click',()=>$('#main-nav').classList.remove('is-open')));
   function filterProducts(value){
     const q=value.toLowerCase().trim();
-    document.querySelectorAll('.product-card').forEach(card=>{card.hidden=!!q&&!card.textContent.toLowerCase().includes(q)});
+    document.querySelectorAll('.product-card,.menu-row').forEach(card=>{card.hidden=!!q&&!card.textContent.toLowerCase().includes(q)});
   }
   $('#search-button').addEventListener('click',()=>{const p=$('#search-panel');p.hidden=!p.hidden;if(!p.hidden)$('#search-input').focus()});
   $('#search-input').addEventListener('input',e=>filterProducts(e.target.value));
@@ -26,16 +22,14 @@
     '#main-nav a:nth-child(3)':'కారాలు',
     '#main-nav a:nth-child(4)':'పండుగ ఆర్డర్లు',
     '#main-nav a:nth-child(5)':'ఎలా ఆర్డర్ చేయాలి',
-    '#main-nav a:nth-child(6)':'మన కథ',
     '.hero h1':'ఆంధ్ర రుచి,<br><em>ఇంకాస్త దగ్గరగా.</em>',
     '.hero-note':'సంప్రదాయ ఆంధ్ర స్వీట్లు, కారాలు మా ఇంటి వంటగది నుంచి, ముందస్తు ఆర్డర్ మీద తయారు చేస్తాము. వాట్సాప్‌లో మాకు మెసేజ్ చేయండి.',
     '.hero .button-wa .wa-label':'వాట్సాప్‌లో ఆర్డర్ చేయండి',
     '.hero .button-ghost':'మా మెనూ చూడండి',
-    '.favourites h2':'ఇంటి ఇష్టాలు <span class="flower">✾</span>',
-    '.favourites .text-link':'వాట్సాప్‌లో ఆర్డర్ చేయండి <span>→</span>',
-    '.categories h2':'మన సంప్రదాయ రుచులు',
-    '.story-copy h2':'ఇంటి రుచి.<br><em>ఆంధ్ర సంప్రదాయం.</em>',
-    '.story-copy .text-link':'మన కథ తెలుసుకోండి <span>→</span>',
+    '.featured h2':'మా వంటగది నుంచి <span class="flower">✾</span>',
+    '.featured .text-link':'వాట్సాప్‌లో ఆర్డర్ చేయండి <span>→</span>',
+    '.menu h2':'మా మెనూ',
+    '.menu-note':'అన్ని ధరలు కిలోకు. మీరు మెసేజ్ చేసినప్పుడు ధర, లభ్యత నిర్ధారిస్తాము.',
     '.festival h2':'పంచుకోవడానికి చేసినవి',
     '.festival .text-link':'ఆర్డర్ ప్లాన్ చేయండి <span>→</span>',
     '.trust-inner h2':'మంచి ఆహారం అంటే అందులో ఏముందో తెలుసుకోవడం.',
@@ -57,5 +51,4 @@
     toast(state.telugu?'తెలుగు ఎంచుకున్నారు':'English selected');
   });
   window.addEventListener('scroll',()=>$('#site-header').classList.toggle('scrolled',scrollY>20),{passive:true});
-  renderProducts();
 })();
