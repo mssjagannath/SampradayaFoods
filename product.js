@@ -4,7 +4,7 @@
   const p=window.SAMPRADAYA_PRODUCTS?.[id];
   if(!p)return;
   const q=s=>document.querySelector(s);
-  q('[data-product-image]').src=p.image;
+  q('[data-product-image]').src=p.image||'assets/placeholder.webp';
   q('[data-product-image]').alt=p.name+', '+p.te;
   q('[data-product-name]').textContent=p.name;
   q('[data-product-te]').textContent=p.te;
