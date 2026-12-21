@@ -19,8 +19,8 @@ window.SAMPRADAYA_PRODUCTS={
   'dry-fruit-laddu':{id:'dry-fruit-laddu',name:'Dry Fruit Laddu',te:'డ్రై ఫ్రూట్ లడ్డు',category:'Sweets',price:700,pack:'1 kg'},
   'poha-mixture':{id:'poha-mixture',name:'Poha Mixture',te:'పోహా మిక్చర్',category:'Savouries',price:650,pack:'1 kg'},
   chekkalu:{id:'chekkalu',name:'Chekkalu',te:'చెక్కలు',category:'Savouries',price:550,pack:'1 kg'},
-  janthikalu:{id:'janthikalu',name:'Janthikalu',te:'జంతికలు',category:'Savouries',price:500,pack:'1 kg',image:'assets/janthikalu.webp',description:'Crisp, golden spirals with the familiar savoury bite of a festive Andhra kitchen.'},
-  murukulu:{id:'murukulu',name:'Murukulu',te:'మురుకులు',category:'Savouries',price:500,pack:'1 kg'},
+  janthikalu:{id:'janthikalu',name:'Janthikalu',te:'జంతికలు',category:'Savouries',price:500,pack:'1 kg'},
+  murukulu:{id:'murukulu',name:'Murukulu',te:'మురుకులు',category:'Savouries',price:500,pack:'1 kg',image:'assets/murukulu.webp',description:'Crisp, golden spirals with the familiar savoury bite of a festive Andhra kitchen.'},
   'sanna-karappusa':{id:'sanna-karappusa',name:'Sanna Karappusa',te:'సన్న కారప్పూస',category:'Savouries',price:600,pack:'1 kg'},
   'karapu-boondi':{id:'karapu-boondi',name:'Karapu Boondi',te:'కారం బూందీ',category:'Savouries',price:550,pack:'1 kg'},
   'spicy-corn-flakes':{id:'spicy-corn-flakes',name:'Spicy Corn Flakes',te:'స్పైసీ కార్న్ ఫ్లేక్స్',category:'Savouries',price:500,pack:'1 kg'}

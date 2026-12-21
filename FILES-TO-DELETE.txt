@@ -1,11 +1,4 @@
-Delete these files from your GitHub repository (they are no longer used):
+Delete these two files from your GitHub repository (replaced by murukulu.html and assets/murukulu.webp):
 
-chegodilu.html
-our-story.html
-blog.html
-andhra-festival-snacks.html
-gifting-andhra-snacks.html
-terms.html
-category.js
-assets/chegodilu.webp
-assets/hero-story.webp
+janthikalu.html
+assets/janthikalu.webp
