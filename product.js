@@ -11,6 +11,6 @@
   q('[data-product-description]').textContent=p.description||'';
   const SP=window.SampradayaPrice;
   q('[data-product-price]').textContent=cfg.showPrices&&SP.has(p)?SP.money(p.price)+' per '+SP.unit(p):'Message us for the price';
-  q('[data-wa-product]').dataset.wa="Hello Sampradaya Foods! I'd like to order "+p.name+".\nQuantity: \nNeeded by: \nDelivery area: ";
+  q('[data-wa-product]').dataset.wa="Hello Sampradaya Foods! I'd like to place an order.\nItems: "+p.name+"\nQuantity: \nNeeded by: \nDelivery area (city and locality): ";
   if(window.SampradayaWA)window.SampradayaWA.bind();
 })();

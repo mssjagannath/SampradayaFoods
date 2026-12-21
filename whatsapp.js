@@ -31,7 +31,7 @@
       if(d.get('name'))lines.push('Name: '+d.get('name'));
       if(d.get('occasion'))lines.push('Occasion: '+d.get('occasion'));
       if(d.get('date'))lines.push('Needed by: '+d.get('date'));
-      if(d.get('area'))lines.push('Delivery area: '+d.get('area'));
+      if(d.get('area'))lines.push('Delivery area (city and locality): '+d.get('area'));
       if(d.get('message'))lines.push('Order details: '+d.get('message'));
       const url=link(lines.join('\n'));
       const win=window.open(url,'_blank','noopener');
