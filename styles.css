@@ -58,7 +58,7 @@
 .button-wa+.policy-note{margin-top:1.4rem}.product-detail-copy .button-wa{margin-top:.2rem}
 
 /* ---- Price list and photo cards ---- */
-.featured-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,300px));gap:2rem;justify-content:start}
+.featured-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2.4rem 2rem;max-width:1100px;margin:0 auto}
 .menu-columns{display:grid;grid-template-columns:1fr 1fr;gap:2.5rem 4.5rem;max-width:1180px;margin:0 auto}
 .menu-group h3,.menu-title{font:600 2.1rem var(--serif);color:var(--navy);margin:0 0 .3rem;padding-bottom:.6rem;border-bottom:1px solid var(--rich);display:flex;align-items:baseline;gap:.9rem}
 .menu-group h3 .telugu{font-size:1.05rem;color:var(--red)}
@@ -85,3 +85,4 @@
   .menu-price{font-size:.98rem}
   .row-wa{padding:.4rem .55rem;font-size:.78rem}
 }
+.featured-grid .product-card{display:flex;flex-direction:column}.featured-grid .product-info{display:flex;flex-direction:column;flex:1}.featured-grid .card-wa{margin-top:auto;align-self:flex-start}.featured-grid .product-info .price{margin-bottom:.9rem}
