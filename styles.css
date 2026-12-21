@@ -87,3 +87,4 @@
 }
 .featured-grid .product-card{display:flex;flex-direction:column}.featured-grid .product-info{display:flex;flex-direction:column;flex:1}.featured-grid .card-wa{margin-top:auto;align-self:flex-start}.featured-grid .product-info .price{margin-bottom:.9rem}
 .trust-band .eyebrow{color:var(--gold)}
+.footer-bottom .fssai-lic{display:inline-flex;align-items:center;gap:.7rem}.fssai-lic img{height:40px;width:auto;background:#fff;border-radius:6px;padding:3px 8px}
