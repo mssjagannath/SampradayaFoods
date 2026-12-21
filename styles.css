@@ -88,3 +88,8 @@
 .featured-grid .product-card{display:flex;flex-direction:column}.featured-grid .product-info{display:flex;flex-direction:column;flex:1}.featured-grid .card-wa{margin-top:auto;align-self:flex-start}.featured-grid .product-info .price{margin-bottom:.9rem}
 .trust-band .eyebrow{color:var(--gold)}
 .footer-bottom .fssai-lic{display:inline-flex;align-items:center;gap:.7rem}.fssai-lic img{height:40px;width:auto;background:#fff;border-radius:6px;padding:3px 8px}
+.header-search{display:flex;align-items:center}
+.search-empty{margin:0 0 2rem;padding:1.4rem 1.5rem;background:var(--cream);border:1px solid var(--line)}.search-empty p{margin:0 0 1rem;color:var(--text);font-size:1.05rem;max-width:560px}
+#favourites,#shop{scroll-margin-top:100px}
+@media(min-width:1051px){.header-search{border:1px solid var(--line);border-radius:999px;background:#fff;padding:.1rem .9rem .1rem .45rem}.header-search .icon-button svg{width:21px;height:21px}.search-inline{border:0;outline:0;background:transparent;font:.95rem var(--sans);width:clamp(150px,13vw,220px);padding:.5rem .2rem;color:var(--text)}.header-search:focus-within{border-color:var(--rich);box-shadow:0 0 0 3px rgba(184,138,71,.2)}.search-panel{display:none!important}}
+@media(max-width:1050px){.search-inline{display:none}}
