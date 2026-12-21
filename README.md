@@ -19,3 +19,4 @@ python3 -m http.server 4173
 ```
 
 Then open http://127.0.0.1:4173/. No build step is needed; the site is plain HTML, CSS and JavaScript and is published with GitHub Pages.
+##Local
