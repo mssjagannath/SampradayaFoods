@@ -44,7 +44,7 @@
       const raw=input.value;if(!raw.trim()){close();return}
       const found=find(raw),top=found.slice(0,6);
       box.innerHTML=top.length
-        ?top.map(p=>'<a class="suggest-item" role="option" href="'+p.id+'.html"><span class="s-name">'+p.name+'</span><span class="s-meta">'+p.category+(showPrices?' \u00b7 '+money(p.price)+' / kg':'')+'</span></a>').join('')+(found.length>top.length?'<a class="suggest-all" href="search.html?q='+encodeURIComponent(raw.trim())+'">See all '+found.length+' results \u2192</a>':'')
+        ?top.map(p=>'<a class="suggest-item" role="option" href="'+p.id+'.html"><span class="s-name">'+p.name+'</span><span class="s-meta">'+p.category+(showPrices&&window.SampradayaPrice.has(p)?' \u00b7 '+money(p.price)+' / '+window.SampradayaPrice.unit(p):'')+'</span></a>').join('')+(found.length>top.length?'<a class="suggest-all" href="search.html?q='+encodeURIComponent(raw.trim())+'">See all '+found.length+' results \u2192</a>':'')
         :'<p class="suggest-none">No matching items. Press Enter and we\u2019ll help you.</p>';
       box.hidden=false;active=-1;input.setAttribute('aria-expanded','true');
     }

@@ -7,8 +7,9 @@
   const products=Object.values(window.SAMPRADAYA_PRODUCTS||{});
   const money=n=>'\u20b9'+n.toLocaleString('en-IN');
   const msg=p=>"Hello Sampradaya Foods! I'd like to order "+p.name+".";
-  const price=p=>cfg.showPrices?`<span class="menu-price">${money(p.price)} <small>/ kg</small></span>`:'';
-  const card=p=>`<article class="product-card"><a href="${p.id}.html" class="product-image-wrap"><img src="${p.image}" alt="${p.name}, ${p.te}" loading="lazy"></a><div class="product-info"><h3><a href="${p.id}.html">${p.name}</a></h3><p class="telugu">${p.te}</p><p class="product-blurb">${p.description||''}</p>${cfg.showPrices?`<p class="price">${money(p.price)} <small>/ kg</small></p>`:''}<a class="card-wa" data-wa="${msg(p)}">${icon}<span>Order on WhatsApp</span></a></div></article>`;
+  const SP=window.SampradayaPrice;
+  const price=p=>cfg.showPrices?(SP.has(p)?`<span class="menu-price">${money(p.price)} <small>/ ${SP.unit(p)}</small></span>`:`<span class="menu-price menu-price-ask">Ask for price</span>`):'';
+  const card=p=>`<article class="product-card"><a href="${p.id}.html" class="product-image-wrap"><img src="${p.image}" alt="${p.name}, ${p.te}" loading="lazy"></a><div class="product-info"><h3><a href="${p.id}.html">${p.name}</a></h3><p class="telugu">${p.te}</p><p class="product-blurb">${p.description||''}</p>${cfg.showPrices?(SP.has(p)?`<p class="price">${money(p.price)} <small>/ ${SP.unit(p)}</small></p>`:`<p class="price">Ask for price</p>`):''}<a class="card-wa" data-wa="${msg(p)}">${icon}<span>Order on WhatsApp</span></a></div></article>`;
   const row=p=>`<div class="menu-row"><div class="menu-name"><a href="${p.id}.html">${p.name}</a><span class="telugu">${p.te}</span></div>${price(p)}<a class="row-wa" data-wa="${msg(p)}" aria-label="Order ${p.name} on WhatsApp">${icon}<span>Order</span></a></div>`;
   document.querySelectorAll('[data-featured]').forEach(root=>{
     const c=root.dataset.featured||document.body.dataset.category;

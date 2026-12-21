@@ -11,7 +11,7 @@
     document.title='Results for \u201c'+raw+'\u201d | Sampradaya Foods';
     const h=document.createElement('h1');h.className='page-title';h.textContent='Results for \u201c'+raw+'\u201d';
     const list=document.createElement('div');list.className='menu-group search-results';
-    list.innerHTML=found.map(p=>'<div class="menu-row"><div class="menu-name"><a href="'+p.id+'.html">'+p.name+'</a><span class="telugu">'+p.te+'</span></div>'+(cfg.showPrices?'<span class="menu-price">'+money(p.price)+' <small>/ kg</small></span>':'')+'<a class="row-wa" data-wa="Hello Sampradaya Foods! I\u2019d like to order '+p.name+'." aria-label="Order '+p.name+' on WhatsApp">'+(WA.icon||'')+'<span>Order</span></a></div>').join('');
+    list.innerHTML=found.map(p=>'<div class="menu-row"><div class="menu-name"><a href="'+p.id+'.html">'+p.name+'</a><span class="telugu">'+p.te+'</span></div>'+(cfg.showPrices?(window.SampradayaPrice.has(p)?'<span class="menu-price">'+money(p.price)+' <small>/ '+window.SampradayaPrice.unit(p)+'</small></span>':'<span class="menu-price menu-price-ask">Ask for price</span>'):'')+'<a class="row-wa" data-wa="Hello Sampradaya Foods! I\u2019d like to order '+p.name+'." aria-label="Order '+p.name+' on WhatsApp">'+(WA.icon||'')+'<span>Order</span></a></div>').join('');
     root.append(h,list);
     if(WA.bind)WA.bind(document);
   }else{

@@ -9,7 +9,8 @@
   q('[data-product-name]').textContent=p.name;
   q('[data-product-te]').textContent=p.te;
   q('[data-product-description]').textContent=p.description||'';
-  q('[data-product-price]').textContent=cfg.showPrices?'\u20b9'+p.price.toLocaleString('en-IN')+' per kg':'Message us for the price';
+  const SP=window.SampradayaPrice;
+  q('[data-product-price]').textContent=cfg.showPrices&&SP.has(p)?SP.money(p.price)+' per '+SP.unit(p):'Message us for the price';
   q('[data-wa-product]').dataset.wa="Hello Sampradaya Foods! I'd like to order "+p.name+".\nQuantity: \nNeeded by: ";
   if(window.SampradayaWA)window.SampradayaWA.bind();
 })();
