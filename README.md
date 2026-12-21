@@ -1,6 +1,6 @@
 # Sampradaya Foods
 
-A simple showcase website for Sampradaya Foods, a home kitchen making Andhra sweets and savouries on a pre-order basis. There is no online checkout: every "Order on WhatsApp" button opens a WhatsApp chat with a ready-written message.
+A simple showcase website for Sampradaya Foods, a home kitchen making Telugu sweets and savouries on a pre-order basis. There is no online checkout: every "Order on WhatsApp" button opens a WhatsApp chat with a ready-written message.
 
 ## Things you will edit most often
 

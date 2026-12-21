@@ -5,7 +5,7 @@
 window.SAMPRADAYA_PRODUCTS={
   bobbatlu:{id:'bobbatlu',name:'Bobbatlu',te:'బొబ్బట్లు',category:'Sweets',price:700,pack:'1 kg',image:'assets/bobbatlu.webp',description:'Thin, soft flatbreads stuffed with a sweet chana dal and jaggery filling, finished with ghee.',home:true},
   ariselu:{id:'ariselu',name:'Ariselu',te:'అరిసెలు',category:'Sweets',price:700,pack:'1 kg',image:'assets/ariselu.webp',description:'A sesame-studded jaggery rice sweet with a soft, handmade texture.',home:true},
-  sunnundalu:{id:'sunnundalu',name:'Sunnundalu',te:'సున్నుండలు',category:'Sweets',price:700,pack:'1 kg',image:'assets/sunnundalu.webp',description:'Traditional Andhra urad dal laddus, made fresh to order.',home:true},
+  sunnundalu:{id:'sunnundalu',name:'Sunnundalu',te:'సున్నుండలు',category:'Sweets',price:700,pack:'1 kg',image:'assets/sunnundalu.webp',description:'Traditional Telugu urad dal laddus, made fresh to order.',home:true},
   badhusha:{id:'badhusha',name:'Badhusha',te:'బాదుషా',category:'Sweets',price:700,pack:'1 kg'},
   'cashew-chikki':{id:'cashew-chikki',name:'Cashew Chikki',te:'జీడిపప్పు చిక్కీ',category:'Sweets',price:850,pack:'1 kg'},
   'kesari-bobbatlu':{id:'kesari-bobbatlu',name:'Kesari Bobbatlu (Sajjappalu)',te:'కేసరి బొబ్బట్లు (సజ్జప్పాలు)',category:'Sweets',price:650,pack:'1 kg'},
@@ -18,10 +18,10 @@ window.SAMPRADAYA_PRODUCTS={
   chalimidi:{id:'chalimidi',name:'Chalimidi',te:'చలిమిడి',category:'Sweets',price:550,pack:'1 kg'},
   'palli-chikki':{id:'palli-chikki',name:'Palli Chikki',te:'పల్లీ చిక్కీ',category:'Sweets',price:550,pack:'1 kg'},
   'dry-fruit-laddu':{id:'dry-fruit-laddu',name:'Dry Fruit Laddu',te:'డ్రై ఫ్రూట్ లడ్డు',category:'Sweets',price:700,pack:'1 kg'},
-  'poha-mixture':{id:'poha-mixture',name:'Poha Mixture',te:'పోహా మిక్చర్',category:'Savouries',price:650,pack:'1 kg',image:'assets/poha-mixture.webp',description:'A crunchy mix of crisp poha, roasted peanuts and curry leaves.',home:true},
+  'poha-mixture':{id:'poha-mixture',name:'Poha Mixture',te:'పోహా మిక్చర్',category:'Savouries',price:650,pack:'1 kg',image:'assets/poha-mixture.webp',description:'A crunchy mix of crisp poha, roasted peanuts, cashew and curry leaves.',home:true},
   chekkalu:{id:'chekkalu',name:'Chekkalu',te:'చెక్కలు',category:'Savouries',price:550,pack:'1 kg',image:'assets/chekkalu.webp',description:'Flat, round, crunchy crackers studded with dal and curry leaf, fried golden.',home:true},
   janthikalu:{id:'janthikalu',name:'Janthikalu',te:'జంతికలు',category:'Savouries',price:500,pack:'1 kg'},
-  murukulu:{id:'murukulu',name:'Murukulu',te:'మురుకులు',category:'Savouries',price:500,pack:'1 kg',image:'assets/murukulu.webp',description:'Crisp, golden spirals with the familiar savoury bite of a festive Andhra kitchen.',home:true},
+  murukulu:{id:'murukulu',name:'Murukulu',te:'మురుకులు',category:'Savouries',price:500,pack:'1 kg',image:'assets/murukulu.webp',description:'Crisp, golden spirals with the familiar savoury bite of a festive Telugu kitchen.',home:true},
   'sanna-karappusa':{id:'sanna-karappusa',name:'Sanna Karappusa',te:'సన్న కారప్పూస',category:'Savouries',price:600,pack:'1 kg',image:'assets/sanna-karappusa.webp',description:'Fine, crisp, golden sev strands with curry leaves.'},
   'karapu-boondi':{id:'karapu-boondi',name:'Karapu Boondi',te:'కారం బూందీ',category:'Savouries',price:550,pack:'1 kg'},
   'spicy-corn-flakes':{id:'spicy-corn-flakes',name:'Spicy Corn Flakes',te:'స్పైసీ కార్న్ ఫ్లేక్స్',category:'Savouries',price:500,pack:'1 kg'}
