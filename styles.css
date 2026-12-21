@@ -86,3 +86,4 @@
   .row-wa{padding:.4rem .55rem;font-size:.78rem}
 }
 .featured-grid .product-card{display:flex;flex-direction:column}.featured-grid .product-info{display:flex;flex-direction:column;flex:1}.featured-grid .card-wa{margin-top:auto;align-self:flex-start}.featured-grid .product-info .price{margin-bottom:.9rem}
+.trust-band .eyebrow{color:var(--gold)}
